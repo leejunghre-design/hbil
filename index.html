@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>에이치입찰연구소</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다. 공공조달 및 전자입찰 정보 서비스, 주식회사 에이치입찰연구소.">
+<meta name="description" content="공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다. 공공조달관리사가 함께하는 공공조달 및 전자입찰 정보 서비스, 주식회사 에이치입찰연구소.">
 <link rel="canonical" href="https://leejunghre-design.github.io/hbil/">
 <meta property="og:url" content="https://leejunghre-design.github.io/hbil/">
 <meta property="og:type" content="website">
@@ -57,6 +57,15 @@ section .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp
 section img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
 .flip img{order:2}
 figure{margin:0}
+.badge{display:flex;align-items:center;gap:8px;min-height:44px;margin-bottom:10px;font-weight:700;color:var(--navy)}
+.badge svg{flex:none;width:26px;height:26px;fill:none;stroke:#0878a4;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.cert{background:var(--sky);color:var(--navy);padding-bottom:0}
+.cert .in{align-items:end}
+.cert .in>div{padding-bottom:clamp(36px,6vw,88px)}
+.cert dl{display:block;margin-top:24px;border-top:2px solid var(--navy)}
+.cert dl div{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid #1b1f4b55}
+.cert dt{width:5.5em}.cert dd{color:inherit;font-weight:700}
+.cert img{aspect-ratio:auto;border-radius:8px 8px 0 0}
 /* 회원 화면 예시 (이미지가 아닌 실제 글자) */
 .ui{background:#fff;color:var(--ink);border-radius:10px;overflow:hidden}
 .ui table{width:100%;border-collapse:collapse}
@@ -131,6 +140,7 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
  .btns .btn{flex:1;padding:0 12px}
  dl{flex-direction:column}
  footer dt{width:7.2em}
+ .cert .in>div{padding-bottom:0}
  .faq dl div{grid-template-columns:minmax(0,1fr)}
  .list thead{display:none}
  .list tr{display:block;padding:18px 18px 16px;border-top:1px solid var(--line)}
@@ -165,11 +175,26 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
   <h1>우리 회사에 맞는 입찰&nbsp;정보를 찾아드립니다</h1>
   <p class="lead">공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다.</p>
   <p class="sub">참가 자격과 적격심사 배점을 미리 확인해, 적합한 공고와 입찰가격 분석을 전해드립니다.</p>
+  <a class="badge" href="#certificate"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 22l5-3 5 3-1.500-8M9.500 9l1.800 1.800L14.500 7.500"/></svg>국가기술자격 공공조달관리사 보유</a>
   <p class="kinds"><span>공사</span><span>용역</span><span>물품</span></p>
   <div class="btns"><a class="btn main" href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a class="btn" href="http://www.hbil.co.kr">회원전용</a></div>
  </div>
  <img src="images/hero.webp" alt="자료를 함께 검토하며 회의하는 사람들">
 </div></div>
+
+<section id="certificate" class="cert"><div class="in">
+ <div>
+  <h2>국가기술자격 공공조달관리사가 함께합니다</h2>
+  <p class="point">2026년 처음 시행된 시험에 합격했습니다</p>
+  <p>공공조달관리사는 조달청의 공공조달 분야 국가기술자격입니다. 자격으로 확인된 전문성과 현장 경험으로 참가 자격과 적격심사를 꼼꼼히 검토합니다.</p>
+  <dl>
+   <div><dt>자격종목</dt><dd>공공조달관리사</dd></div>
+   <div><dt>취득자</dt><dd>이온유 대표이사</dd></div>
+   <div><dt>합격일</dt><dd>2026년 12월 18일</dd></div>
+  </dl>
+ </div>
+ <figure><img src="images/certificate.webp" width="960" height="898" alt="이온유 대표이사의 공공조달관리사 국가기술자격증. 개인정보는 가렸습니다"></figure>
+</div></section>
 
 <section id="service" class="dark"><div class="in">
  <img src="images/info.webp" alt="공공기관 서류와 체크리스트">
