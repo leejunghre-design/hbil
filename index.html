@@ -63,7 +63,7 @@ figure{margin:0}
 .cal{padding:clamp(18px,2.4vw,30px)}
 .ui-h{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:750}
 .ui-h svg{width:24px;height:24px;fill:none;stroke:#0b5cff;stroke-width:1.8}
-.cal caption{padding:14px 0 6px;font-weight:700}
+.cal table{margin-top:12px}
 .cal th,.cal td{width:14.28%;height:42px;padding:0;text-align:center;font-size:16px;font-weight:500}
 .cal th{font-size:15px;font-weight:650}
 .cal tr>:first-child{color:#c8202f}
@@ -178,7 +178,7 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
   <p class="point">공고 확인부터 분석까지 함께합니다</p>
   <p class="txt">국내 공공조달 시장의 데이터를 체계적으로 검토하여, 회원사의 비즈니스에 필요한 핵심 정보만 전달합니다.</p>
   <ul class="svc">
-   <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg><div>1:1 맞춤분석<p>입찰 건마다 분석을 요청하면 전담 분석가가 살펴봅니다.</p></div></li>
+   <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg><div>1:1 맞춤분석<p>요청하지 않아도 분석가가 참가 자격과 적격심사 배점을 미리 검토해, 적합한 공고의 입찰가격을 분석해 드립니다.</p></div></li>
    <li><svg viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg><div>투찰전략<p>완료된 분석 결과와 투찰전략을 리포트로 확인합니다.</p></div></li>
    <li><svg viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="3.500"/><path d="M11 13l9.500-9.500M17 3.500V7h3.500"/></svg><div>낙찰예측<p>입찰 건의 낙찰 가능성과 예상 낙찰가를 확인합니다.</p></div></li>
   </ul>
@@ -202,7 +202,7 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
 <section id="platform" class="dark"><div class="in">
  <figure><div class="ui cal">
   <p class="ui-h"><svg viewBox="0 0 24 24"><path d="M3.500 5.500h17v15h-17zM3.500 10h17M8 3v5M16 3v5"/></svg>분석 일정 안내</p>
-  <table><caption>2026년 12월</caption>
+  <table aria-label="분석 일정 달력 예시">
    <tr><th scope="col">일</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th></tr>
    <tr><td class="off">29</td><td class="off">30</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
    <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
