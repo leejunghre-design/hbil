@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>에이치입찰연구소</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다. 공공조달 및 전자입찰 정보 서비스, 주식회사 에이치입찰연구소.">
+<link rel="canonical" href="https://leejunghre-design.github.io/hbil/">
+<meta property="og:url" content="https://leejunghre-design.github.io/hbil/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://leejunghre-design.github.io/hbil/images/share.png">
+<meta property="og:title" content="에이치입찰연구소">
+<meta property="og:description" content="공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{color-scheme:light;--navy:#1b1f4b;--sky:#26bef0;--ink:#1c2030;--soft:#4d5468;--line:#dfe3ea;--gut:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* 한글은 단어 중간에서 끊지 않고, 화면보다 넓어지지 않게 */
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:4px}
+h1,h2,p,ul{margin:0}
+h1,h2{line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}
+.in{max-width:1200px;margin:auto}
+
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);padding:0 var(--gut)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:18px;color:var(--navy);white-space:nowrap}
+.brand img{width:36px;height:35px}
+nav{display:flex;align-items:center;gap:26px;font-size:16px;font-weight:550;white-space:nowrap}
+nav a{display:flex;align-items:center;min-height:44px}
+nav a:hover{color:#0878a4}
+#menu{display:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:8px;font-weight:700;white-space:nowrap;border:2px solid var(--navy);color:var(--navy);background:#fff}
+.btn.main{background:var(--navy);color:#fff}
+.btn:hover{border-color:#0878a4;background:#0878a4;color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{padding:clamp(36px,5vw,72px) var(--gut) clamp(40px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero img{width:100%;height:auto}
+h1{font-size:clamp(38px,5vw,60px);font-weight:800;color:var(--navy)}
+.lead{font-size:clamp(18px,1.7vw,21px);font-weight:600;margin:20px 0 10px}
+.sub{color:var(--soft);margin-bottom:30px}
+
+section{padding:clamp(52px,7vw,104px) var(--gut)}
+section .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,88px);align-items:center}
+section img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+.flip img{order:2}
+section h2{font-size:clamp(29px,3.4vw,44px);font-weight:800;color:var(--navy)}
+.point{font-size:clamp(18px,1.6vw,21px);font-weight:650;margin:14px 0 8px}
+.txt{color:var(--soft)}
+section ul{list-style:none;padding:0;margin-top:26px;border-top:1px solid var(--line)}
+section li{display:flex;gap:14px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-weight:600;line-height:1.45}
+li svg{flex:none;width:26px;height:26px;fill:none;stroke:#0878a4;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dark{background:var(--navy);color:#fff}
+.dark h2{color:#fff}.dark .txt{color:#cbd2ea}
+.dark ul,.dark li{border-color:#41477c}.dark li svg{stroke:var(--sky)}
+
+.call{background:var(--sky);color:var(--navy);padding-block:clamp(44px,5vw,72px)}
+.call .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:26px 40px}
+.call p{font-weight:650}
+.tel{display:block;font-size:clamp(38px,5vw,60px);font-weight:800;line-height:1.15;letter-spacing:-.02em;white-space:nowrap}
+.call .btn:not(.main){background:transparent}
+.call .btn:hover{background:#fff;border-color:#fff;color:var(--navy)}
+
+footer{padding:40px var(--gut) 48px;font-size:15px;color:var(--soft)}
+footer b{display:block;color:var(--navy);font-size:17px;margin-bottom:12px}
+dl{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0}
+dl div{display:flex;gap:8px}
+dt{flex:none}dd{margin:0;color:var(--ink)}
+.bar{display:none}
+
+@media(max-width:960px){
+ nav{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:4px var(--gut) 14px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px #1b1f4b22}
+ nav.open{display:flex}
+ nav a{min-height:52px;border-bottom:1px solid var(--line);font-size:17px}
+ nav a:last-child{border:0}
+ #menu{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;padding:0;border:0;background:none;color:var(--navy);cursor:pointer}
+ #menu svg{width:28px;height:28px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+}
+@media(max-width:720px){
+ .hero .in,section .in{grid-template-columns:minmax(0,1fr)}
+ .flip img{order:0}
+ section img{aspect-ratio:4/3}
+ .hero{padding-top:32px}
+ .btns .btn{flex:1;padding:0 12px}
+ dl{flex-direction:column}
+ dt{width:7.2em}
+ /* 폰 하단 고정 버튼 */
+ body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+ .bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;z-index:9;left:0;right:0;bottom:0;background:var(--navy);color:#fff;padding-bottom:env(safe-area-inset-bottom,0px)}
+ .bar a{display:flex;align-items:center;justify-content:center;height:60px;font-weight:700;font-size:16px;white-space:nowrap}
+ .bar a:nth-child(2){background:var(--sky);color:var(--navy)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <a class="brand" href="#top"><img src="logo.svg" alt="">에이치입찰연구소</a>
+ <button id="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <nav id="nav">
+  <a href="#info">공공조달 정보</a><a href="#data">데이터 연구</a><a href="#ai">전산 시스템</a><a href="#platform">회원 플랫폼</a>
+  <a href="https://blog.naver.com/hbil2022">블로그</a><a href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a href="http://www.hbil.co.kr">회원전용</a>
+ </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="in">
+ <div>
+  <h1>작은 기술 큰 변화</h1>
+  <p class="lead">공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다.</p>
+  <p class="sub">공공조달 및 전자입찰 분야의 데이터와 경험을 바탕으로 회원사에 최적의 정보를 제공합니다.</p>
+  <div class="btns"><a class="btn main" href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a class="btn" href="http://www.hbil.co.kr">회원전용</a></div>
+ </div>
+ <img src="images/hero.webp" alt="자료를 함께 검토하며 회의하는 사람들">
+</div></div>
+
+<section id="info" class="dark"><div class="in">
+ <img src="images/info.webp" alt="공공기관 서류와 체크리스트">
+ <div>
+  <h2>공공조달 정보의 모든 것</h2>
+  <p class="point">필요한 정보를 더 쉽고 편리하게</p>
+  <p class="txt">국내 공공조달 시장의 데이터를 체계적으로 검토하여, 회원사의 비즈니스에 필요한 핵심 정보만 전달합니다.</p>
+  <ul>
+   <li><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M8.5 11l2 2 3-3.500"/></svg>빠르고 정확한 맞춤형 공고 정보 확인</li>
+   <li><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.500"/><path d="M9 20h6M12 16v4"/></svg>한눈에 파악하는 최적의 전자입찰 정보 제공</li>
+   <li><svg viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>다각도 정밀 분석을 통한 데이터 기반 정보 활용</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="data" class="flip"><div class="in">
+ <img src="images/data.webp" alt="전국 지도와 전자입찰 데이터 연구 노트" loading="lazy">
+ <div>
+  <h2>전자입찰 데이터 연구</h2>
+  <p class="point">사람의 경험은 여전히 중요합니다</p>
+  <p class="txt">기술은 편리함을 만들고, 경험은 방향을 찾습니다. 2013년부터 축적된 데이터 연구와 현장 경험을 바탕으로 더 나은 선택을 위한 정보를 제공합니다.</p>
+  <ul>
+   <li><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>전국 전자입찰 데이터 실시간 축적</li>
+   <li><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></svg>지역 · 업종 · 발주처별 입찰 흐름 및 동향 분석</li>
+   <li><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18.500 14.800c2 .9 3 2.700 3 5.200"/></svg>데이터와 경험을 바탕으로 한 정보 제공</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="ai" class="dark"><div class="in">
+ <img src="images/ai.webp" alt="입찰 데이터를 분석하는 AI 로봇과 그래프" loading="lazy">
+ <div>
+  <h2>AI 기반 전산 시스템</h2>
+  <p class="point">경험 위에 기술을 더했습니다</p>
+  <p class="txt">방대한 입찰 데이터를 AI 기술로 빠르고 정확하게 취합하여, 직관적이고 편리하게 활용할 수 있는 최적의 시스템을 구현합니다.</p>
+  <ul>
+   <li><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2.500V6M15 2.500V6M9 18v3.500M15 18v3.500M2.500 9H6M2.500 15H6M18 9h3.500M18 15h3.500"/></svg>효율적인 데이터 흐름을 돕는 AI 시스템</li>
+   <li><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.500-3.500L3 10M3 4.500V10h5.500M4 13a8 8 0 0 0 14.500 3.500L21 14M21 19.500V14h-5.500"/></svg>지속적인 기능 개선과 시스템 고도화</li>
+   <li><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg>사용자 중심의 직관적이고 편리한 UI/UX 제공</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="platform" class="flip"><div class="in">
+ <img src="images/platform.webp" alt="노트북과 폰에 띄운 회원 전용 화면" loading="lazy">
+ <div>
+  <h2>회원 전용 플랫폼</h2>
+  <p class="point">더 편리하고 안전한 환경을 만듭니다</p>
+  <p class="txt">시공간의 제약 없는 회원 전용 스마트 플랫폼을 통해, 필요한 정보를 실시간으로 안전하게 확인하세요.</p>
+  <ul>
+   <li><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>원스톱(One-Stop) 통합 서비스 환경 제공</li>
+   <li><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.300 7.700-8 9-4.700-1.300-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg>안정적인 데이터 관리와 보안 인프라</li>
+   <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4"/><path d="M12 1.500V6M12 18v4.500M1.500 12H6M18 12h4.500"/></svg>최신 데이터 분석 기반의 맞춤형 정보 제공</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="call"><div class="in">
+ <div><p>고객상담</p><a class="tel" href="tel:02-6953-8135">02-6953-8135</a></div>
+ <div class="btns"><a class="btn main" href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a class="btn" href="https://blog.naver.com/hbil2022">블로그</a></div>
+</div></section>
+</main>
+
+<footer><div class="in">
+ <b>주식회사 에이치입찰연구소</b>
+ <dl>
+  <div><dt>대표이사</dt><dd>이온유</dd></div>
+  <div><dt>사업자등록번호</dt><dd>603-87-03563</dd></div>
+  <div><dt>고객상담</dt><dd><a href="tel:02-6953-8135">02-6953-8135</a></dd></div>
+  <div><dt>팩스</dt><dd>0303-3441-8081</dd></div>
+  <div><dt>이메일</dt><dd><a href="mailto:hbil2022@naver.com">hbil2022@naver.com</a></dd></div>
+  <div><dt>주소</dt><dd>서울특별시 강서구 마곡중앙4로 10, A동 5층 513호(마곡동, 그랑트윈타워)</dd></div>
+ </dl>
+</div></footer>
+
+<div class="bar"><a href="tel:02-6953-8135">전화상담</a><a href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a href="http://www.hbil.co.kr">회원전용</a></div>
+
+<script>{
+const b=document.getElementById('menu'),n=document.getElementById('nav');
+const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.onclick=()=>set(!n.classList.contains('open'));
+document.addEventListener('click',e=>{if(!b.contains(e.target)&&(!n.contains(e.target)||e.target.closest('a')))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+}</script>
+</body>
+</html>
