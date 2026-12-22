@@ -45,7 +45,8 @@ nav a:hover{color:#0878a4}
 .hero{padding:clamp(36px,5vw,72px) var(--gut) clamp(40px,5vw,72px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
 .hero img{width:100%;height:auto}
-h1{font-size:clamp(38px,5vw,60px);font-weight:800;color:var(--navy)}
+.slogan{font-weight:700;color:#0878a4;margin-bottom:10px}
+h1{font-size:clamp(34px,4.4vw,54px);font-weight:800;color:var(--navy)}
 .lead{font-size:clamp(18px,1.7vw,21px);font-weight:600;margin:20px 0 10px}
 .sub{color:var(--soft);margin-bottom:30px}
 
@@ -53,6 +54,7 @@ section{padding:clamp(52px,7vw,104px) var(--gut)}
 section .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,88px);align-items:center}
 section img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
 .flip img{order:2}
+figure{margin:0}figcaption{margin-top:10px;font-size:14px;color:#cbd2ea}
 section h2{font-size:clamp(29px,3.4vw,44px);font-weight:800;color:var(--navy)}
 .point{font-size:clamp(18px,1.6vw,21px);font-weight:650;margin:14px 0 8px}
 .txt{color:var(--soft)}
@@ -107,7 +109,7 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
  <a class="brand" href="#top"><img src="logo.svg" alt="">에이치입찰연구소</a>
  <button id="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
  <nav id="nav">
-  <a href="#info">공공조달 정보</a><a href="#data">데이터 연구</a><a href="#ai">전산 시스템</a><a href="#platform">회원 플랫폼</a>
+  <a href="#info">공공조달 정보</a><a href="#data">데이터와 AI</a><a href="#platform">회원 플랫폼</a>
   <a href="https://blog.naver.com/hbil2022">블로그</a><a href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a href="http://www.hbil.co.kr">회원전용</a>
  </nav>
 </div></header>
@@ -115,7 +117,8 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
 <main id="top">
 <div class="hero"><div class="in">
  <div>
-  <h1>작은 기술 큰 변화</h1>
+  <p class="slogan">작은 기술 큰 변화</p>
+  <h1>우리 회사에 맞는 입찰&nbsp;정보를 찾아드립니다</h1>
   <p class="lead">공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다.</p>
   <p class="sub">공공조달 및 전자입찰 분야의 데이터와 경험을 바탕으로 회원사에 최적의 정보를 제공합니다.</p>
   <div class="btns"><a class="btn main" href="https://www.hbil.co.kr/conty/?cd=member&amp;cf=join">가입신청</a><a class="btn" href="http://www.hbil.co.kr">회원전용</a></div>
@@ -140,33 +143,19 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
 <section id="data" class="flip"><div class="in">
  <img src="images/data.webp" alt="전국 지도와 전자입찰 데이터 연구 노트" loading="lazy">
  <div>
-  <h2>전자입찰 데이터 연구</h2>
-  <p class="point">사람의 경험은 여전히 중요합니다</p>
-  <p class="txt">기술은 편리함을 만들고, 경험은 방향을 찾습니다. 2013년부터 축적된 데이터 연구와 현장 경험을 바탕으로 더 나은 선택을 위한 정보를 제공합니다.</p>
+  <h2>전자입찰 데이터와 AI</h2>
+  <p class="point">경험 위에 기술을 더했습니다</p>
+  <p class="txt">2013년부터 축적된 데이터 연구와 현장 경험에, 방대한 입찰 데이터를 빠르고 정확하게 취합하는 AI 기술을 더해 더 나은 선택을 위한 정보를 제공합니다.</p>
   <ul>
    <li><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>전국 전자입찰 데이터 실시간 축적</li>
    <li><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></svg>지역 · 업종 · 발주처별 입찰 흐름 및 동향 분석</li>
-   <li><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18.500 14.800c2 .9 3 2.700 3 5.200"/></svg>데이터와 경험을 바탕으로 한 정보 제공</li>
-  </ul>
- </div>
-</div></section>
-
-<section id="ai" class="dark"><div class="in">
- <img src="images/ai.webp" alt="입찰 데이터를 분석하는 AI 로봇과 그래프" loading="lazy">
- <div>
-  <h2>AI 기반 전산 시스템</h2>
-  <p class="point">경험 위에 기술을 더했습니다</p>
-  <p class="txt">방대한 입찰 데이터를 AI 기술로 빠르고 정확하게 취합하여, 직관적이고 편리하게 활용할 수 있는 최적의 시스템을 구현합니다.</p>
-  <ul>
    <li><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2.500V6M15 2.500V6M9 18v3.500M15 18v3.500M2.500 9H6M2.500 15H6M18 9h3.500M18 15h3.500"/></svg>효율적인 데이터 흐름을 돕는 AI 시스템</li>
-   <li><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.500-3.500L3 10M3 4.500V10h5.500M4 13a8 8 0 0 0 14.500 3.500L21 14M21 19.500V14h-5.500"/></svg>지속적인 기능 개선과 시스템 고도화</li>
-   <li><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg>사용자 중심의 직관적이고 편리한 UI/UX 제공</li>
   </ul>
  </div>
 </div></section>
 
-<section id="platform" class="flip"><div class="in">
- <img src="images/platform.webp" alt="노트북과 폰에 띄운 회원 전용 화면" loading="lazy">
+<section id="platform" class="dark"><div class="in">
+ <figure><img src="images/platform.webp" alt="노트북과 폰에 띄운 회원 전용 화면" loading="lazy"><figcaption>이해를 돕기 위한 예시 화면입니다.</figcaption></figure>
  <div>
   <h2>회원 전용 플랫폼</h2>
   <p class="point">더 편리하고 안전한 환경을 만듭니다</p>
