@@ -57,7 +57,32 @@ section .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp
 section img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
 .flip img{order:2}
 figure{margin:0}
-#platform figure img{aspect-ratio:auto;border-radius:8px}
+/* 회원 화면 예시 (이미지가 아닌 실제 글자) */
+.ui{background:#fff;color:var(--ink);border-radius:10px;overflow:hidden}
+.ui table{width:100%;border-collapse:collapse}
+.cal{padding:clamp(18px,2.4vw,30px)}
+.ui-h{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:750}
+.ui-h svg{width:24px;height:24px;fill:none;stroke:#0b5cff;stroke-width:1.8}
+.cal caption{padding:14px 0 6px;font-weight:700}
+.cal th,.cal td{width:14.28%;height:42px;padding:0;text-align:center;font-size:16px;font-weight:500}
+.cal th{font-size:15px;font-weight:650}
+.cal tr>:first-child{color:#c8202f}
+.cal .off,.cal tr>.off:first-child{color:#a3a9b6}
+.cal b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#0b5cff;color:#fff}
+.due{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:16px;font-weight:550;line-height:1.45}
+.due:first-of-type{margin-top:8px}
+.due em{flex:none;font-style:normal;font-weight:700;color:#c8202f}
+.list th{padding:14px 16px;background:#effcf9;color:#0f665f;font-size:15px;font-weight:700;border-bottom:1px solid #a9e6dc}
+.list td{padding:18px 16px;text-align:center;font-size:16px;line-height:1.45;border-top:1px solid var(--line)}
+.list .nm{text-align:left}
+.list strong{font-weight:650}
+.list small{display:block;font-size:15px;color:#245f9e}
+.list i{display:inline-block;margin-right:5px;padding:1px 6px;border-radius:4px;color:#fff;font-size:13px;font-weight:600;font-style:normal}
+.st{display:inline-block;padding:3px 10px;border:1px solid #c3c9d4;border-radius:6px;font-size:14px;font-weight:600;white-space:nowrap}
+.st.new{background:#1f5fe0;border-color:#1f5fe0;color:#fff}
+.amt,.end{white-space:nowrap}
+.amt{display:inline-block;text-align:right;color:#c8202f}
+.list .end{font-weight:700;color:#c8202f}
 .wide{grid-column:1/-1}
 .faq{max-width:1200px;margin:auto}
 .faq dl{display:block;margin-top:28px;border-top:2px solid var(--navy)}
@@ -107,6 +132,13 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
  dl{flex-direction:column}
  footer dt{width:7.2em}
  .faq dl div{grid-template-columns:minmax(0,1fr)}
+ .list thead{display:none}
+ .list tr{display:block;padding:18px 18px 16px;border-top:1px solid var(--line)}
+ .list tr:first-child{border:0}
+ .list td{display:flex;justify-content:space-between;gap:14px;padding:3px 0;border:0;text-align:right}
+ .list td:first-child{display:block;text-align:left}
+ .list .nm{display:block;padding:8px 0 10px}
+ .list td[data-k]::before{content:attr(data-k);flex:none;color:var(--soft);font-weight:500}
  /* 폰 하단 고정 버튼 */
  body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
  .bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;z-index:9;left:0;right:0;bottom:0;background:var(--navy);color:#fff;padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -168,7 +200,19 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
 </div></section>
 
 <section id="platform" class="dark"><div class="in">
- <figure><img src="images/schedule.webp" width="447" height="389" alt="회원 화면의 분석 일정 달력" loading="lazy"><figcaption>분석 일정을 달력으로 확인하는 회원 화면</figcaption></figure>
+ <figure><div class="ui cal">
+  <p class="ui-h"><svg viewBox="0 0 24 24"><path d="M3.500 5.500h17v15h-17zM3.500 10h17M8 3v5M16 3v5"/></svg>분석 일정 안내</p>
+  <table><caption>2026년 12월</caption>
+   <tr><th scope="col">일</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th></tr>
+   <tr><td class="off">29</td><td class="off">30</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+   <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+   <tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td></tr>
+   <tr><td>20</td><td>21</td><td><b>22</b></td><td>23</td><td>24</td><td>25</td><td>26</td></tr>
+   <tr><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td class="off">1</td><td class="off">2</td></tr>
+  </table>
+  <p class="due"><span>방배동 565-1 <span style="white-space:nowrap">건축물(지하)</span> 해체 및 흙막이 공사</span><em>D-2</em></p>
+  <p class="due"><span>2027년 공무원 다면평가 대행 용역</span><em>D-6</em></p>
+ </div><figcaption>회원 화면 예시: 분석 일정을 달력으로 확인합니다.</figcaption></figure>
  <div>
   <h2>회원 전용 플랫폼</h2>
   <p class="point">더 편리하고 안전한 환경을 만듭니다</p>
@@ -179,7 +223,14 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
    <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4"/><path d="M12 1.500V6M12 18v4.500M1.500 12H6M18 12h4.500"/></svg>최신 데이터 분석 기반의 맞춤형 정보 제공</li>
   </ul>
  </div>
- <figure class="wide"><picture><source media="(max-width:720px)" srcset="images/list-m.webp" width="536" height="284"><img src="images/list.webp" width="1227" height="284" alt="입찰리스트 화면. 공고명, 발주처, 금액, 참가제한, 마감일을 보여줍니다" loading="lazy"></picture><figcaption>참가할 수 있는 공고를 모아 보는 입찰리스트 화면</figcaption></figure>
+ <figure class="wide"><div class="ui"><table class="list">
+  <thead><tr><th>구분</th><th>공고명 / 발주처</th><th>기초 / 추정</th><th>참가제한</th><th>입찰마감</th></tr></thead>
+  <tbody>
+   <tr><td><span class="st new">미확인</span></td><td class="nm"><i style="background:#c93f3f">A값</i><i style="background:#0f766e">상호</i><strong>방배동 565-1 <span style="white-space:nowrap">건축물(지하)</span> 해체 및 흙막이 공사</strong><small>서울주택도시개발공사</small></td><td data-k="기초 / 추정"><span class="amt">4,004,234,000 <small>3,878,368,470</small></span></td><td data-k="참가제한">전국</td><td data-k="입찰마감" class="end">12/24 10:00</td></tr>
+   <tr><td><span class="st new">미확인</span></td><td class="nm"><i style="background:#a85f00">정정</i><i style="background:#1a7196">수의</i><strong>2027년 공무원 다면평가 대행 용역</strong><small>경기도 의회사무처</small></td><td data-k="기초 / 추정"><span class="amt">34,000,000 <small>30,909,091</small></span></td><td data-k="참가제한">서울 / 경기</td><td data-k="입찰마감" class="end">12/28 10:00</td></tr>
+   <tr><td><span class="st">진행중</span></td><td class="nm"><i style="background:#1a7196">수의</i><i style="background:#2f7d32">중소</i><strong>2027년 갈매도서관 ICT장비 통합유지관리 용역</strong><small>경기도 구리시</small></td><td data-k="기초 / 추정"><span class="amt">93,569,000 <small>85,062,727</small></span></td><td data-k="참가제한">서울 / 경기</td><td data-k="입찰마감" class="end">12/28 10:00</td></tr>
+  </tbody></table>
+ </div><figcaption>회원 화면 예시: 참가할 수 있는 공고를 입찰리스트에서 모아 봅니다.</figcaption></figure>
 </div></section>
 
 <section id="faq"><div class="faq">
